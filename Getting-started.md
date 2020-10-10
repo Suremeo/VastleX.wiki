@@ -5,7 +5,7 @@ Grab a release via the release section on Github that corresponds to your OS, i.
 ### 2.) VastleX Plugin Engine
 
 Grab a VastleX engine plugin, by that I mean a plugin that verifies the `secret`, which we will explain later, thus, denying any connection
-that does not have the same secret/not from a proxy.
+that does not have the same secret/not from a proxy. The plugin also provides basic API on transferring the player to another server, etc.
 
 For example, if you are using PocketMine-MP, use the following [plugin](https://github.com/VastleLLC/VastleX-PM).
 
