@@ -46,7 +46,7 @@ The default config looks like this:
 
 Let's break down every single config option.
 
-The `Fallback` handles the server to which the player gets to when their current server goes down, or something magically happened. You should leave the `Listener` option as default since it serves as an entrance for players, the default 19132 port. The `Lobby` should reflect the server you wish players to get sent to on the first join. The `Minecraft` covers options like Auth, which verifies their login before allowing them to enter, setting that to false will allow crack players to join, which is dangerous.... 
+The `Fallback` handles the server to which the player gets to when their current server goes down, or something magically happens. You should leave the `Listener` option as default since it serves as an entrance for players, the default 19132 port. The `Lobby` should reflect the server you wish players to get sent to on the first join. The `Minecraft` covers options like Auth, which verifies their login before allowing them to enter, setting that to false will allow crack players to join, which is dangerous.... 
 
 ## One last thing
 The `Secret` will not be the same for everyone, it uses crypto/rand, I recommend you leaving it as-is... Unless you know what you are doing
